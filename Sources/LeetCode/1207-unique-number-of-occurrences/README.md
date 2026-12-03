@@ -4,7 +4,7 @@
 
 **Difficulty:** Easy
 **Tags:** Hash Table
-**Status:** ⬜ Not started
+**Status:** ✅ Completed
 
 ## Problem
 
@@ -22,5 +22,5 @@ Given an integer array `arr`, return `true` if every distinct value occurs a dif
 
 ## Complexity
 
-- Time:
-- Space:
+- Time: O(n)
+- Space: O(n)
